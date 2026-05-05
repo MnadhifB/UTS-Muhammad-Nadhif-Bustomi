@@ -1,0 +1,18 @@
+<h2>Dashboard</h2>
+
+<div id="data"></div>
+
+<a href="laporan.html">Lihat Laporan</a>
+
+<script>
+let booking = JSON.parse(localStorage.getItem("booking"));
+
+if (booking) {
+    document.getElementById("data").innerText =
+        "Paket: " + booking.paket +
+        " | Tanggal: " + booking.tanggal +
+        " | Status: " + booking.status;
+} else {
+    document.getElementById("data").innerText = "Belum ada booking";
+}
+</script>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Paket</title>
+</head>
+<body>
+
+<h2>Pilih Paket</h2>
+
+<div class="card">
+    <h3>Prewedding</h3>
+    <p>Rp 1.000.000</p>
+    <button onclick="booking('Prewedding')">Booking</button>
+</div>
+
+<div class="card">
+    <h3>Wisuda</h3>
+    <p>Rp 500.000</p>
+    <button onclick="booking('Wisuda')">Booking</button>
+</div>
+
+<script>
+function booking(paket) {
+    localStorage.setItem("paket", paket);
+    window.location.href = "booking.html";
+}
+</script>
+
+</body>
+</html>

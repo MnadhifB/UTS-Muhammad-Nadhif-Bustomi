@@ -1,0 +1,28 @@
+<h2>Booking</h2>
+
+<p id="paket"></p>
+
+<input type="date" id="tanggal">
+<button onclick="booking()">Booking</button>
+
+<script>
+// tampilkan paket
+let paket = localStorage.getItem("paket");
+document.getElementById("paket").innerText = "Paket: " + paket;
+
+function booking() {
+    let tanggal = document.getElementById("tanggal").value;
+
+    let data = {
+        paket: paket,
+        tanggal: tanggal,
+        status: "Pending"
+    };
+
+    // simpan semua jadi satu
+    localStorage.setItem("booking", JSON.stringify(data));
+
+    alert("Booking berhasil!");
+    window.location.href = "dashboard.html";
+}
+</script>
